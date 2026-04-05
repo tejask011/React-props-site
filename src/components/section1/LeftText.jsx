@@ -11,7 +11,7 @@ const LeftText = () => {
         <h3 className='text-7xl font-bold mb-5'>Prospective <br /> <span>Customers </span> <br /> Segmentation
 
         </h3>
-        <p className='font-normal text-lg text-gray-700'>
+        <p className=' text-lg text-gray-700 font-bold'>
           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum ex sit, obcaecati assumenda maxime praesentium qui dolorum quasi itaque sed!
         </p>
 

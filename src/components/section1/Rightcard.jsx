@@ -9,7 +9,7 @@ const Rightcard = (props) => {
     
     <div className="h-full w-80 p-6  flex justify-center items-center shrink-0">
 
-      <div className="relative w-90 h-150 rounded-3xl overflow-hidden hover:scale-90 transition-transform duration-200">
+      <div id='' className="relative w-90 h-150 rounded-3xl overflow-hidden hover:scale-90 transition-transform duration-200">
         
      
         <img
